@@ -2,7 +2,7 @@ import argparse, hashlib, io, os, shutil, sys, traceback, urllib.request, zipfil
 from . import build, game, ps3
 from .catalog import COSTUMES
 
-VERSION = '1.3.0'
+VERSION = '1.3.1'
 BEPINEX = 'https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.2/BepInEx_win_x64_5.4.23.2.zip'
 BEPINEX_SHA = 'f752ce4e838f4c305b9da1404b6745f2cff23b8bfd494f79f0c84d0a01f59b46'
 ROOT = getattr(sys, '_MEIPASS', os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -20,7 +20,7 @@ def pick(title, file=False):
 
 
 def yes(q):
-    return input(q + ' [y/N, o/N] ').strip().lower() in ('y', 'yes', 'o', 'oui')
+    return input(q + '\n  y = yes, n = no / o = oui, n = non : ').strip().lower() in ('y', 'yes', 'o', 'oui')
 
 
 def install_loader(root):
@@ -59,7 +59,7 @@ def main():
         p = pick('PS3 DLC folder / Dossier des DLC PS3'); src = [p] if p else []
         if not src:
             raise SystemExit('No folder selected.')
-        if not o.hd and yes("\nUse V's mod zip for HD textures? / Utiliser le zip du mod de V pour les textures HD ?"):
+        if not o.hd and yes("\nOptional: do you have V's mod (Wii_PS3 DLC Ports zip, voeu.neocities.org)? It gives sharper textures and Cheria's BoA costume.\nFacultatif : as-tu le zip du mod de V ? Il donne des textures plus nettes et la tenue BoA de Cheria."):
             o.hd = pick("V's mod (zip)", True)
     D = ps3.Dump(src); hd = build.HD(o.hd) if o.hd else None; todo = []
     print('\nDLC found / DLC trouves :')
