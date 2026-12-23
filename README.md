@@ -7,6 +7,12 @@ Brings the PS3 costume DLC that were left out of **Tales of Graces f Remastered 
 - **No original game file is modified**: everything lives in `BepInEx/plugins/RestoredCostumes`.
 - Only the DLC found in your dump are built. If you own two of them, you get two.
 
+| ![Haseo, Kallen and Zero after a battle](images/group.jpg) | ![Subtitles are back in the costume scenes](images/subtitles.jpg) |
+|:---:|:---:|
+| Haseo, Kallen and Zero after a battle | Subtitles are back in the costume scenes |
+| ![Haseo in the costume list](images/haseo.jpg) | ![BoA's costume (needs V's mod)](images/boa.jpg) |
+| Haseo in the costume list | BoA's costume (needs V's mod) |
+
 ## What the patch adds
 
 **Costumes**
@@ -108,6 +114,12 @@ Remet dans **Tales of Graces f Remastered (Steam)** les costumes DLC PS3 qui en 
 
 - **Aucun fichier d'origine du jeu n'est modifié** : tout se trouve dans `BepInEx/plugins/RestoredCostumes`.
 - Seuls les DLC trouvés dans ta copie sont fabriqués : si tu en as deux, tu en auras deux.
+
+| ![Haseo, Kallen et Zero après un combat](images/group.jpg) | ![Les scènes des costumes ont retrouvé leurs sous-titres](images/subtitles.jpg) |
+|:---:|:---:|
+| Haseo, Kallen et Zero après un combat | Les scènes des costumes ont retrouvé leurs sous-titres |
+| ![Haseo dans la liste des costumes](images/haseo.jpg) | ![La tenue de BoA (il faut le mod de V)](images/boa.jpg) |
+| Haseo dans la liste des costumes | La tenue de BoA (il faut le mod de V) |
 
 ### Ce que le patch ajoute
 
