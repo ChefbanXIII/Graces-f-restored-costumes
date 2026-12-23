@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+# never commit game data
+*.bundle
+*.edat
+*.dat
+*.acf
+*.adx
+*.se3
+*.pkg
+*.rap
+*.zip

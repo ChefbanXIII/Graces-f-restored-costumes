@@ -1,0 +1,38 @@
+name: build
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  exe:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt pyinstaller
+      - run: >
+          pyinstaller --onefile --console --name RestoredCostumesPatcher
+          --hidden-import graces_costumes.__main__ --collect-submodules graces_costumes
+          --collect-all UnityPy --collect-all imageio_ffmpeg --collect-all texture2ddecoder --collect-all etcpak
+          --collect-all astc_encoder --collect-all fmod_toolkit --collect-all archspec
+          --add-data "plugin/RestoredCostumes.dll;plugin" patcher.py
+      - name: smoke test
+        shell: bash
+        run: |
+          dist/RestoredCostumesPatcher.exe --version
+          python -m graces_costumes --help
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RestoredCostumesPatcher
+          path: dist/RestoredCostumesPatcher.exe
+      - name: release
+        if: startsWith(github.ref, 'refs/tags/v')
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/RestoredCostumesPatcher.exe --title "$GITHUB_REF_NAME" --generate-notes
