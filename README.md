@@ -6,7 +6,7 @@ Brings the PS3 costume DLC that were left out of **Tales of Graces f Remastered 
 
 - Costumes are **added as new titles**. No existing costume or title is replaced.
 - The original PS3 skeleton, skinning and **cloth/hair physics** are converted, not approximated.
-- The original battle themes come back for Haseo and the three idol costumes. In Options, keep Battle Music Settings on its first choice: when the battle playlist is active, the game gives it priority over costume music.
+- The original battle themes come back for Haseo and the three idol costumes.
 - Only the DLC found in your dump are built. If you own two of them, you get two.
 - **No original game file is modified**: everything lives in `BepInEx/plugins/RestoredCostumes`.
 
@@ -75,7 +75,7 @@ Remet dans **Tales of Graces f Remastered (Steam)** les costumes DLC PS3 qui en 
 
 - Les costumes sont **ajoutés comme nouveaux titres**. Rien n'est remplacé.
 - Le squelette, les poids et la **physique d'origine de la PS3** (capes, jupes, cheveux) sont convertis, pas approximés.
-- Les musiques de combat d'origine reviennent pour Haseo et les trois tenues d'idoles. Dans Options, laisse le réglage de la musique de combat sur son premier choix : si la liste de lecture est active, le jeu la fait passer avant la musique des tenues.
+- Les musiques de combat d'origine reviennent pour Haseo et les trois tenues d'idoles.
 - Seuls les DLC trouvés dans ta copie sont fabriqués : si tu en as deux, tu en auras deux.
 - **Aucun fichier d'origine du jeu n'est modifié.**
 

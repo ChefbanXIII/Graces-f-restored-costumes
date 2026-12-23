@@ -2,7 +2,7 @@ import argparse, hashlib, io, os, shutil, sys, traceback, urllib.request, zipfil
 from . import build, game, ps3
 from .catalog import COSTUMES
 
-VERSION = '1.0.1'
+VERSION = '1.0.0'
 BEPINEX = 'https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.2/BepInEx_win_x64_5.4.23.2.zip'
 BEPINEX_SHA = 'f752ce4e838f4c305b9da1404b6745f2cff23b8bfd494f79f0c84d0a01f59b46'
 ROOT = getattr(sys, '_MEIPASS', os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
