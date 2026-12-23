@@ -112,7 +112,7 @@ Remet dans **Tales of Graces f Remastered (Steam)** les costumes DLC PS3 qui en 
 
 **Costumes**
 - Jusqu'à 12 costumes (11 DLC, voir le tableau plus haut), **ajoutés comme nouveaux titres**. Rien n'est remplacé.
-- Le squelette, les poids et la **physique d'origine de la PS3** (capes, jupes, cheveux) sont convertis, pas approximés.
+- Les tenues bougent comme sur PS3 : le squelette, la façon dont la tenue suit le corps et la **physique d'origine** (capes, jupes, cheveux) viennent directement des DLC, rien n'est refait à la main. Seule la tenue BoA n'a pas sa physique d'origine.
 - Ils apparaissent dans le menu DLC du jeu et comptent dans la liste des costumes comme les autres.
 
 **Musiques**
