@@ -10,8 +10,8 @@ Brings the PS3 costume DLC that were left out of **Tales of Graces f Remastered 
 ## What the patch adds
 
 **Costumes**
-- Up to 12 costumes (11 DLC, see the list below), **added as new titles**. No existing costume or title is replaced.
-- The original PS3 skeleton, skinning and **cloth/hair physics** are converted, not approximated.
+- Up to 12 costumes (11 DLC, see [the table](#supported-dlc)), **added as new titles**. No existing costume or title is replaced.
+- The costumes move as they did on PS3: the skeleton, the way the outfit follows the body and the **original physics** (capes, skirts, hair) come straight from the DLC, nothing is redone by hand. Only the BoA costume lacks its original physics.
 - They appear in the in-game DLC menu and count in the costume list like any other.
 
 **Music**
@@ -105,31 +105,15 @@ Licensed under GPL-3.0. Unofficial fan project, not affiliated with Bandai Namco
 
 Remet dans **Tales of Graces f Remastered (Steam)** les costumes DLC PS3 qui en ont été retirés, **à partir de ta propre copie des DLC PS3**.
 
-- **Aucun fichier d'origine du jeu n'est modifié.**
+- **Aucun fichier d'origine du jeu n'est modifié** : tout se trouve dans `BepInEx/plugins/RestoredCostumes`.
 - Seuls les DLC trouvés dans ta copie sont fabriqués : si tu en as deux, tu en auras deux.
 
 ### Ce que le patch ajoute
 
 **Costumes**
-- Jusqu'à 12 costumes (11 DLC, voir le tableau juste en dessous), **ajoutés comme nouveaux titres**. Rien n'est remplacé.
+- Jusqu'à 12 costumes (11 DLC, voir [le tableau](#dlc-pris-en-charge)), **ajoutés comme nouveaux titres**. Aucun costume ni titre existant n'est remplacé.
 - Les tenues bougent comme sur PS3 : le squelette, la façon dont la tenue suit le corps et la **physique d'origine** (capes, jupes, cheveux) viennent directement des DLC, rien n'est refait à la main. Seule la tenue BoA n'a pas sa physique d'origine.
 - Ils apparaissent dans le menu DLC du jeu et comptent dans la liste des costumes comme les autres.
-
-| Personnage | Costume | Fichier PS3 (version japonaise) | En plus |
-|---|---|---|---|
-| Asbel | Suzaku Kururugi | contents038 | |
-| Asbel | .hack//Haseo | contents018 | musiques de combat |
-| Sophie | C.C. | contents039 | |
-| Sophie | Hatsune Miku, Habits de Miku | contents042 | deux titres |
-| Sophie | Idolmaster Eri | contents015 | musiques de combat |
-| Cheria | Kallen Kozuki | contents040 | |
-| Cheria | Idolmaster Ryo | contents016 | musiques de combat |
-| Cheria | Chanteuse (BoA) | aucun : Wii seulement | il faut le mod de V, sans la physique d'origine |
-| Pascal | Toro | contents043 | |
-| Pascal | Idolmaster Ai | contents017 | musiques de combat |
-| Richard | Zero | contents041 | |
-
-Les DLC sont reconnus à leur contenu : le numéro du fichier n'a pas d'importance.
 
 **Musiques**
 - Les musiques de combat et de victoire d'origine reviennent avec Haseo et les trois tenues d'idoles, au même volume que celles du jeu.
@@ -160,24 +144,58 @@ Les DLC sont reconnus à leur contenu : le numéro du fichier n'a pas d'importan
 
 **Pas encore vérifié en jeu** : les scènes de Sophie et Pascal, et les langues autres que le français.
 
-> **Ce dépôt ne contient aucune donnée du jeu** : ni modèle, ni texture, ni musique, ni DLC. Il te faut le jeu Steam et tes propres DLC PS3.
+> **Ce dépôt ne contient aucune donnée du jeu** : ni modèle, ni texture, ni musique, ni DLC. Les demandes de ce genre seront fermées. Il te faut le jeu Steam et tes propres DLC PS3.
+
+### DLC pris en charge
+
+| Personnage | Costume | Fichier PS3 (version japonaise) | En plus |
+|---|---|---|---|
+| Asbel | Suzaku Kururugi | contents038 | |
+| Asbel | .hack//Haseo | contents018 | musiques de combat |
+| Sophie | C.C. | contents039 | |
+| Sophie | Hatsune Miku, Habits de Miku | contents042 | deux titres |
+| Sophie | Idolmaster Eri | contents015 | musiques de combat |
+| Cheria | Kallen Kozuki | contents040 | |
+| Cheria | Idolmaster Ryo | contents016 | musiques de combat |
+| Cheria | Chanteuse (BoA) | aucun : Wii seulement | il faut le mod de V, sans la physique d'origine |
+| Pascal | Toro | contents043 | |
+| Pascal | Idolmaster Ai | contents017 | musiques de combat |
+| Richard | Zero | contents041 | |
+
+Les DLC sont reconnus à leur contenu : le numéro du fichier n'a pas d'importance. Les autres costumes PS3 sont déjà inclus dans la version Steam.
 
 ### Utilisation
 
-1. Sauvegarde tes parties et ferme le jeu.
-2. Extrais et **déchiffre** tes DLC PS3 : il faut les fichiers `contentsNNNB` et `contentsNNND` (`.edat` ou `.dat`), dans un dossier ou un zip. L'outil ne déchiffre rien.
-3. Télécharge `RestoredCostumesPatcher.exe` dans les [Releases](../../releases) et lance-le. Il trouve le jeu Steam, demande ton dossier de DLC et affiche ce qu'il a reconnu.
-4. Dans le jeu, récupère les nouveaux DLC dans le menu prévu, équipe le titre et monte-le en niveau pour débloquer le costume.
+1. Sauvegarde tes parties (`%LOCALAPPDATA%\BANDAI NAMCO Entertainment\Tales of Graces f Remastered\Saved`) et ferme le jeu.
+2. Extrais et **déchiffre** tes DLC PS3. Il faut les fichiers `contentsNNNB` et `contentsNNND` (`.edat` ou `.dat`), dans un dossier ou un zip. L'outil ne déchiffre rien.
+3. Télécharge `RestoredCostumesPatcher.exe` sur la page [Releases](../../releases) et lance-le. Il trouve le jeu Steam, demande ton dossier de DLC et affiche ce qu'il a reconnu.
+4. Lance le jeu et récupère les nouveaux DLC dans le menu DLC, comme les autres. Équipe le titre et monte-le en niveau pour débloquer le costume.
 
-**Textures plus nettes (facultatif)** : si tu as le mod *Wii_PS3 DLC Ports* de **V** ([voeu.neocities.org](https://voeu.neocities.org)), donne son zip au patcheur pour utiliser ses textures HD et ajouter la tenue BoA de Cheria.
+Le chargeur de mods ([BepInEx](https://github.com/BepInEx/BepInEx) 5.4.23.2) est téléchargé depuis sa page officielle s'il n'est pas encore installé, et le fichier est vérifié.
 
-**Désinstaller** : équipe d'abord un autre titre sur chaque personnage et sauvegarde, puis supprime `BepInEx/plugins/RestoredCostumes`. Garde une copie de ta sauvegarde : une partie faite avec les titres ajoutés n'a pas été testée sans le mod.
+**Textures plus nettes (facultatif).** Par défaut, les textures des costumes sont celles de la PS3. Si tu as le mod *Wii_PS3 DLC Ports* de **V** ([voeu.neocities.org](https://voeu.neocities.org)), donne son zip au patcheur pour utiliser ses textures améliorées et ajouter la tenue BoA.
 
-Le module ne déclare que les emplacements qu'il ajoute : **il ne débloque aucun DLC payant de Steam**. Si le jeu est mis à jour et qu'il ne le reconnaît plus, il se désactive tout seul.
+#### Ligne de commande
+
+    pip install -r requirements.txt
+    python -m graces_costumes --game "C:\...\Tales of Graces f Remastered" --dlc "D:\mes dlc" [--hd "mod de V.zip"] [--list] [--only asbel_suzaku]
+
+#### Désinstaller
+
+Équipe d'abord un autre titre sur chaque personnage et sauvegarde, puis lance le patcheur avec `--uninstall` ou supprime `BepInEx/plugins/RestoredCostumes`. Garde une copie de ta sauvegarde : une partie faite avec les titres ajoutés n'a pas été testée sans le mod.
+
+### Bon à savoir
+
+- Le module ne déclare que les emplacements qu'il ajoute. **Il ne débloque aucun DLC payant de Steam.**
+- Il vérifie la version du jeu au démarrage et se désactive s'il ne la reconnaît pas, par exemple après une mise à jour.
+- Les textures de brillance des costumes de Miku n'ont pas d'équivalent dans le remaster et sont ignorées.
+- Un problème ? Ouvre une issue avec le fichier `BepInEx/LogOutput.log`. Ne joins jamais de fichiers du jeu.
 
 ### Crédits
 
-- **V** – [voeu.neocities.org](https://voeu.neocities.org) – les portages de costumes d'origine, source facultative des textures HD et de la tenue BoA
 - **eArmada8** – [gracesf_model_tool](https://github.com/eArmada8/gracesf_model_tool), la référence pour le format des modèles PS3
+- **V** – [voeu.neocities.org](https://voeu.neocities.org) – les portages de costumes d'origine, source facultative des textures HD et de la tenue BoA
 - [BepInEx](https://github.com/BepInEx/BepInEx), [Harmony](https://github.com/pardeike/Harmony), [UnityPy](https://github.com/K0lb3/UnityPy), [FFmpeg](https://ffmpeg.org)
 - Écrit avec l'aide de Claude (Anthropic)
+
+Sous licence GPL-3.0. Projet de fan non officiel, sans lien avec Bandai Namco Entertainment ni avec les détenteurs des licences présentes dans les DLC.
