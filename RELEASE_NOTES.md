@@ -1,4 +1,4 @@
-Download **RestoredCostumesPatcher.exe** below, then follow the [instructions](https://github.com/ChefbanXIII/Graces-f-restored-costumes#how-to-use). You need the Steam game and your own decrypted PS3 DLC: nothing from the game is included.
+First public version. Download **RestoredCostumesPatcher.exe** below, then follow the [instructions](https://github.com/ChefbanXIII/Graces-f-restored-costumes#how-to-use). You need the Steam game and your own decrypted PS3 DLC: nothing from the game is included.
 
 **What it adds**
 - Up to 12 PS3 costumes as new titles, with their original cloth and hair physics: Suzaku, Haseo, C.C., Kallen, Zero, Miku (x2), Toro, the three Idolmaster outfits, and BoA (needs the mod by V, [voeu.neocities.org](https://voeu.neocities.org))
@@ -9,11 +9,9 @@ Download **RestoredCostumesPatcher.exe** below, then follow the [instructions](h
 
 **Tested**: full installation with this exe, costumes, music and playlist, in French. Not checked in game yet: the scenes with Sophie and Pascal, and the other languages. Back up your saves first.
 
-Change since 1.3.0: clearer question about V's mod in the patcher. No need to reinstall if you already have 1.3.0.
-
 ---
 
-Télécharge **RestoredCostumesPatcher.exe** ci-dessous, puis suis le [mode d'emploi](https://github.com/ChefbanXIII/Graces-f-restored-costumes#utilisation). Il te faut le jeu Steam et tes propres DLC PS3 déchiffrés : rien du jeu n'est fourni.
+Première version publique. Télécharge **RestoredCostumesPatcher.exe** ci-dessous, puis suis le [mode d'emploi](https://github.com/ChefbanXIII/Graces-f-restored-costumes#utilisation). Il te faut le jeu Steam et tes propres DLC PS3 déchiffrés : rien du jeu n'est fourni.
 
 **Ce que ça ajoute**
 - Jusqu'à 12 costumes PS3 en nouveaux titres, avec leur physique d'origine : Suzaku, Haseo, C.C., Kallen, Zero, Miku (x2), Toro, les trois tenues Idolmaster, et BoA (il faut le mod de V, [voeu.neocities.org](https://voeu.neocities.org))
@@ -23,5 +21,3 @@ Télécharge **RestoredCostumesPatcher.exe** ci-dessous, puis suis le [mode d'em
 - Les textes dans les dix langues du jeu
 
 **Testé** : installation complète avec cet exe, costumes, musiques et liste de lecture, en français. Pas encore vérifié en jeu : les scènes de Sophie et Pascal, et les autres langues. Sauvegarde tes parties avant.
-
-Changement depuis la 1.3.0 : question plus claire sur le mod de V dans le patcheur. Inutile de réinstaller si tu as déjà la 1.3.0.
