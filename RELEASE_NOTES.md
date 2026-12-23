@@ -5,7 +5,7 @@ First public version. Download **RestoredCostumesPatcher.exe** below, then follo
 **What it adds**
 - Up to 12 new titles, each with its PS3 costume and its original cloth and hair physics: Suzaku, Haseo, C.C., Kallen, Zero, Miku (x2), Toro, the three Idolmaster outfits, and BoA (needs the mod by V, [voeu.neocities.org](https://voeu.neocities.org))
 - Optional: with the same mod by V, sharper textures for the other costumes. Without it, they use the original PS3 textures
-- The original battle themes of Haseo and the idols, also added to the Battle Music Playlist
+- The battle themes of Haseo and the idols, which come with their costumes. They can also be picked in the Battle Music Playlist if you own the Battle BGM Pack (separate Steam DLC)
 - Subtitles for the costume victory scenes
 - Texts in the ten languages of the game
 
@@ -20,7 +20,7 @@ Première version publique. Télécharge **RestoredCostumesPatcher.exe** ci-dess
 **Ce que ça ajoute**
 - Jusqu'à 12 nouveaux titres, chacun avec son costume PS3 et sa physique d'origine : Suzaku, Haseo, C.C., Kallen, Zero, Miku (x2), Toro, les trois tenues Idolmaster, et BoA (il faut le mod de V, [voeu.neocities.org](https://voeu.neocities.org))
 - Facultatif : avec ce même mod de V, des textures plus nettes pour les autres costumes. Sans lui, ils gardent les textures d'origine de la PS3
-- Les musiques de combat d'origine de Haseo et des idoles, ajoutées aussi à la liste de lecture
+- Les musiques de combat de Haseo et des idoles, qui viennent avec leurs costumes. Elles peuvent aussi être choisies dans la liste de lecture si tu as le Battle BGM Pack (autre DLC, vendu sur Steam)
 - Les sous-titres des scènes de fin de combat liées aux costumes
 - Les textes dans les dix langues du jeu
 
