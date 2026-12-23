@@ -16,7 +16,7 @@ namespace RestoredCostumes
 {
     // Adds costumes in empty DLC slots. It never grants a paid Steam DLC:
     // only the slots added by this plugin are declared.
-    [BepInPlugin("local.tog.restoredcostumes", "Restored Costumes", "1.0.0")]
+    [BepInPlugin("local.tog.restoredcostumes", "Restored Costumes", "1.0.1")]
     public class Plugin : BaseUnityPlugin
     {
         class Slot { public int Number, Order; public string Folder; }
@@ -26,7 +26,7 @@ namespace RestoredCostumes
         static readonly List<Slot> Slots = new List<Slot>();
         static readonly List<List<Asset>> Packs = new List<List<Asset>>();
         static readonly List<KeyValuePair<string, string>> Redirects = new List<KeyValuePair<string, string>>();
-        class Track { public string File; public long Samples; }
+        class Track { public string File; public long Samples; public IntPtr Data; public int Size; }
         static readonly Dictionary<string, Track> Music = new Dictionary<string, Track>();
         static readonly HashSet<CriAtomExPlayer> Used = new HashSet<CriAtomExPlayer>();
         static bool registered, busy;
@@ -91,7 +91,18 @@ namespace RestoredCostumes
                 if (Used.Remove(__instance)) __instance.UnsetCategory(); // player handed back to the game
                 return true;
             }
-            __instance.SetFile(null, t.File);
+            // The game creates its players with maxPath = 0, so SetFile is refused: hand over the file content instead.
+            if (t.Data == IntPtr.Zero)
+            {
+                try
+                {
+                    byte[] b = File.ReadAllBytes(t.File);
+                    IntPtr p = Marshal.AllocHGlobal(b.Length); Marshal.Copy(b, 0, p, b.Length);
+                    t.Size = b.Length; t.Data = p; // kept until the game closes: the audio thread reads it while playing
+                }
+                catch (Exception e) { L.LogError("Music file unreadable: " + e.Message); return true; }
+            }
+            __instance.SetData(t.Data, t.Size);
             __instance.SetFormat(CriAtomEx.Format.ADX);
             __instance.SetNumChannels(2);
             __instance.SetSamplingRate(48000);
