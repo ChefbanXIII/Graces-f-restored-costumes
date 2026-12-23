@@ -111,9 +111,25 @@ Remet dans **Tales of Graces f Remastered (Steam)** les costumes DLC PS3 qui en 
 ### Ce que le patch ajoute
 
 **Costumes**
-- Jusqu'à 12 costumes (11 DLC, voir le tableau plus haut), **ajoutés comme nouveaux titres**. Rien n'est remplacé.
+- Jusqu'à 12 costumes (11 DLC, voir le tableau juste en dessous), **ajoutés comme nouveaux titres**. Rien n'est remplacé.
 - Les tenues bougent comme sur PS3 : le squelette, la façon dont la tenue suit le corps et la **physique d'origine** (capes, jupes, cheveux) viennent directement des DLC, rien n'est refait à la main. Seule la tenue BoA n'a pas sa physique d'origine.
 - Ils apparaissent dans le menu DLC du jeu et comptent dans la liste des costumes comme les autres.
+
+| Personnage | Costume | Fichier PS3 (version japonaise) | En plus |
+|---|---|---|---|
+| Asbel | Suzaku Kururugi | contents038 | |
+| Asbel | .hack//Haseo | contents018 | musiques de combat |
+| Sophie | C.C. | contents039 | |
+| Sophie | Hatsune Miku, Habits de Miku | contents042 | deux titres |
+| Sophie | Idolmaster Eri | contents015 | musiques de combat |
+| Cheria | Kallen Kozuki | contents040 | |
+| Cheria | Idolmaster Ryo | contents016 | musiques de combat |
+| Cheria | Chanteuse (BoA) | aucun : Wii seulement | il faut le mod de V, sans la physique d'origine |
+| Pascal | Toro | contents043 | |
+| Pascal | Idolmaster Ai | contents017 | musiques de combat |
+| Richard | Zero | contents041 | |
+
+Les DLC sont reconnus à leur contenu : le numéro du fichier n'a pas d'importance.
 
 **Musiques**
 - Les musiques de combat et de victoire d'origine reviennent avec Haseo et les trois tenues d'idoles, au même volume que celles du jeu.
