@@ -93,7 +93,7 @@ Equip another title on every character and save first, then run the patcher with
 ## Credits
 
 - **eArmada8** – [gracesf_model_tool](https://github.com/eArmada8/gracesf_model_tool), the reference for the PS3 model format
-- **V** – the original costume ports, optional source for HD textures and the BoA costume
+- **V** – [voeu.neocities.org](https://voeu.neocities.org) – the original costume ports, optional source for HD textures and the BoA costume
 - [BepInEx](https://github.com/BepInEx/BepInEx), [Harmony](https://github.com/pardeike/Harmony), [UnityPy](https://github.com/K0lb3/UnityPy), [FFmpeg](https://ffmpeg.org)
 - Written with the help of Claude (Anthropic)
 
@@ -158,3 +158,10 @@ Remet dans **Tales of Graces f Remastered (Steam)** les costumes DLC PS3 qui en 
 **Désinstaller** : équipe d'abord un autre titre sur chaque personnage et sauvegarde, puis supprime `BepInEx/plugins/RestoredCostumes`. Garde une copie de ta sauvegarde : une partie faite avec les titres ajoutés n'a pas été testée sans le mod.
 
 Le module ne déclare que les emplacements qu'il ajoute : **il ne débloque aucun DLC payant de Steam**. Si le jeu est mis à jour et qu'il ne le reconnaît plus, il se désactive tout seul.
+
+### Crédits
+
+- **V** – [voeu.neocities.org](https://voeu.neocities.org) – les portages de costumes d'origine, source facultative des textures HD et de la tenue BoA
+- **eArmada8** – [gracesf_model_tool](https://github.com/eArmada8/gracesf_model_tool), la référence pour le format des modèles PS3
+- [BepInEx](https://github.com/BepInEx/BepInEx), [Harmony](https://github.com/pardeike/Harmony), [UnityPy](https://github.com/K0lb3/UnityPy), [FFmpeg](https://ffmpeg.org)
+- Écrit avec l'aide de Claude (Anthropic)
