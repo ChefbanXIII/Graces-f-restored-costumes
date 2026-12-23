@@ -55,3 +55,6 @@ COSTUMES = [
         _o(74, 'JURI00B', 'JURI00L', 1099008, 10099200, 642, 'Songstress', 'Chanteuse', "Cheria's Songstress costume title.\nWear the singer BoA's outfit.", 'Titre à costume pour Cheria. Mettez-vous dans la\npeau de la chanteuse BoA.', 'Cheria (BoA) over Natalia'),
     ], tail_from=67, hd_only=True, ja=dict(title='歌姫', desc='シェリア衣装称号「歌姫」\nBoAの衣装が楽しめます。', addon='シェリア「BoA」衣装称号')),
 ]
+
+from .names import complete  # noqa: E402
+complete(COSTUMES)

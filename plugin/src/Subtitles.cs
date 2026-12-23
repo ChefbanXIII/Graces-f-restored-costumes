@@ -12,8 +12,8 @@ public static class Subtitles
 {
     struct Line
     {
-        public float At; public int Face; public string Fr, En;
-        public Line(double at, int face, string fr, string en) { At = (float)at; Face = face; Fr = fr; En = en; }
+        public float At; public int Face; public string Text;
+        public Line(double at, int face, string text) { At = (float)at; Face = face; Text = text; }
     }
 
     const int Asbel = 0x80, Sophie = 0x40, Cheria = 0x10, Malik = 0x08, Pascal = 0x04, Richard = 0x02;
@@ -21,22 +21,16 @@ public static class Subtitles
     // key: voice VBV_<key>_01_01
     static readonly Dictionary<int, Line[]> Scenes = new Dictionary<int, Line[]>
     {
-        { 68, new[] { new Line(0, Malik, "Tu es devenu fort.\nBien plus qu'à l'époque...", "You've grown strong.\nFar stronger than back then..."),
-                      new Line(4.8, Asbel, "Je n'avais pas le choix...\nC'est grâce à vous, capitaine.", "I had no choice but to...\nIt's all thanks to you, Captain.") } },
-        { 69, new[] { new Line(0, Richard, "J'aimerais vous inviter\nà une fête à Barona.", "I'd like to invite you all\nto a party in Barona."),
-                      new Line(3.1, Cheria, "Hein ?! Nous ?", "Huh?! Us?"),
-                      new Line(6.1, Sophie, "Moi aussi, je vais monter\nsur la scène qui brille ?", "Do I get to go up\non the sparkly stage too?"),
-                      new Line(10.1, Pascal, "Alors, au travail !\nOn répète tous les quatre !", "Then let's get practicing,\nall four of us!"),
-                      new Line(12.6, Sophie | Cheria, "Oui !", "Yeah!"),
-                      new Line(14.0, Richard, "Attendez, laissez-moi\nd'abord vous expliquer !", "Wait, let me\nexplain first!") } },
-        { 70, new[] { new Line(0, Asbel, "Moi, je suis Asbel Lhant.", "I am Asbel Lhant, after all.") } },
-        { 71, new[] { new Line(0, Sophie, "Je l'ai trouvé... mon...", "I found it... my...") } },
-        { 72, new[] { new Line(0, Cheria, "Il y a peu, j'étais encore\ncensée être fragile...", "Until recently, I was supposed\nto be the sickly one..."),
-                      new Line(4.0, Richard, "Censée être fragile ?!", "Supposed to be?!") } },
-        { 73, new[] { new Line(0, Pascal, "Tu sais, mon rêve à moi, c'est\nde devenir un chat sauvage, miaou !", "You know what? My dream is\nto become a wildcat, meow!") } },
-        { 74, new[] { new Line(0, Sophie, "♪ ♪ ♪", "♪ ♪ ♪") } },
-        { 75, new[] { new Line(0, Sophie, "♪ ♪ ♪", "♪ ♪ ♪") } },
-        { 76, new[] { new Line(0, Richard, "Seuls ceux qui sont prêts à être vendus\nont le droit de vendre des gelées de pomme !", "Only those prepared to be sold\nhave the right to sell Apple Gels!") } },
+        { 68, new[] { new Line(0, Malik, Texts.Haseo1), new Line(4.8, Asbel, Texts.Haseo2) } },
+        { 69, new[] { new Line(0, Richard, Texts.Party1), new Line(3.1, Cheria, Texts.Party2), new Line(6.1, Sophie, Texts.Party3),
+                      new Line(10.1, Pascal, Texts.Party4), new Line(12.6, Sophie | Cheria, Texts.Party5), new Line(14.0, Richard, Texts.Party6) } },
+        { 70, new[] { new Line(0, Asbel, Texts.Suzaku) } },
+        { 71, new[] { new Line(0, Sophie, Texts.CC) } },
+        { 72, new[] { new Line(0, Cheria, Texts.Kallen1), new Line(4.0, Richard, Texts.Kallen2) } },
+        { 73, new[] { new Line(0, Pascal, Texts.Toro) } },
+        { 74, new[] { new Line(0, Sophie, Texts.Notes) } },
+        { 75, new[] { new Line(0, Sophie, Texts.Notes) } },
+        { 76, new[] { new Line(0, Richard, Texts.Zero) } },
     };
 
     // Two entries of the message table are borrowed in turn, so that the game sees a new number for each line.
@@ -73,7 +67,7 @@ public static class Subtitles
         int i = 0; while (i + 1 < lines.Length && now - start >= lines[i + 1].At) i++;
         if (i != shown)
         {
-            if (!Put(i % 2, lines[i].Face, language == "fr" ? lines[i].Fr : lines[i].En)) { lines = null; return original; }
+            if (!Put(i % 2, lines[i].Face, Texts.Pick(lines[i].Text, language))) { lines = null; return original; }
             shown = i;
         }
         return Slot[i % 2];

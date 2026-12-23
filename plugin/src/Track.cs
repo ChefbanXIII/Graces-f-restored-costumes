@@ -6,6 +6,14 @@ using System.Runtime.InteropServices;
 public class Track
 {
     public string File; public long Samples; public double Gain = 0.45; public IntPtr Data; public int Size;
+    long loopStart, loopEnd; // in samples, 0 = plays once
+
+    /// <summary>position in the song, in ms, from the time elapsed since it started</summary>
+    public long Position(long ms)
+    {
+        long s = loopStart * 1000 / 48000, e = loopEnd * 1000 / 48000;
+        return Math.Max(1, e > s && ms >= e ? s + (ms - s) % (e - s) : ms); // the game takes 0 for "not started yet"
+    }
 
     public void Load()
     {
@@ -13,6 +21,7 @@ public class Track
         {
             if (Data != IntPtr.Zero) return;
             byte[] w = ToWave(System.IO.File.ReadAllBytes(File), Gain);
+            if (w[72] == 1) { loopStart = BitConverter.ToInt32(w, 88); loopEnd = BitConverter.ToInt32(w, 92) + 1L; }
             IntPtr p = Marshal.AllocHGlobal(w.Length); Marshal.Copy(w, 0, p, w.Length);
             Size = w.Length; Data = p; // kept until the game closes: the audio thread reads it while playing
         }

@@ -17,7 +17,7 @@ namespace RestoredCostumes
 {
     // Adds costumes in empty DLC slots. It never grants a paid Steam DLC:
     // only the slots added by this plugin are declared.
-    [BepInPlugin("local.tog.restoredcostumes", "Restored Costumes", "1.1.0")]
+    [BepInPlugin("local.tog.restoredcostumes", "Restored Costumes", "1.3.0")]
     public class Plugin : BaseUnityPlugin
     {
         class Slot { public int Number, Order; public string Folder; }
@@ -68,6 +68,8 @@ namespace RestoredCostumes
                     h.Patch(AccessTools.Method(typeof(Noble.SoundManager), "GetMessageId"), postfix: new HarmonyMethod(typeof(Plugin), nameof(AfterMessageId)));
                 }
                 catch (Exception e) { Subtitles.Native = 0; L.LogError("Subtitles disabled: " + e.Message); }
+                try { h.Patch(AccessTools.Method(typeof(Noble.SoundManager), "GetSequencePosition"), postfix: new HarmonyMethod(typeof(Plugin), nameof(AfterPosition))); }
+                catch (Exception e) { L.LogError("Song position unavailable: " + e.Message); }
                 L.LogInfo("Ready: " + Slots.Count + " slot(s), " + Packs.Count + " pack(s).");
             }
             catch (Exception e) { L.LogError(e); }
@@ -127,12 +129,35 @@ namespace RestoredCostumes
             __result = true; return false;
         }
 
+        // The playlist is filled when the game reads its DLC, which can happen again: checked before each sound.
+        static bool playlistOff; static long native0;
+        static void AddToPlaylist()
+        {
+            if (playlistOff || Music.Count == 0) return;
+            try { int n = Playlist.Tick(native0, Music.ContainsKey, SingletonLanguage()); if (n > 0) L.LogInfo("Battle Music Playlist: " + n + " song(s) added"); }
+            catch (Exception e) { playlistOff = true; L.LogError(e); }
+        }
+
         // Subtitles of the costume victory scenes
         static void AfterPlaySound(string __2, uint __result)
         {
+            AddToPlaylist();
+            Track t;
+            if (__2 != null && Music.TryGetValue(__2, out t)) { if (Playing.Count > 32) Playing.Clear(); Playing[__result] = t; }
             if (__2 == null || !__2.StartsWith("VB")) return;
             try { Subtitles.Voice(__2, __result, Time.unscaledTime); } catch (Exception e) { L.LogError(e); }
         }
+
+        // Our songs have no CRI sequence: without this the game reads -1 and the music list shows 59:59.
+        static readonly Dictionary<uint, Track> Playing = new Dictionary<uint, Track>();
+        static void AfterPosition(uint __1, ref long __result)
+        {
+            Track t;
+            if (__result >= 0 || !Playing.TryGetValue(__1, out t)) return;
+            long ms = criAtomExPlayback_GetTime(__1);
+            if (ms >= 0) __result = t.Position(ms);
+        }
+        [DllImport("cri_ware_unity")] static extern long criAtomExPlayback_GetTime(uint id);
 
         static void AfterMessageId(uint __0, ref long __result)
         {
@@ -151,7 +176,7 @@ namespace RestoredCostumes
             foreach (Slot s in Slots)
                 if (s.Number < 1 || s.Number >= TableLen || Marshal.ReadInt32(table, s.Number * 4) != -1) { L.LogError("Slot " + s.Number + " is not free: plugin disabled."); return false; }
             if (!HookPath(m)) return false;
-            Subtitles.Native = m.ToInt64();
+            Subtitles.Native = native0 = m.ToInt64();
             uint old, dummy;
             if (!VirtualProtect(table, (UIntPtr)(TableLen * 4), 4, out old)) { L.LogError("VirtualProtect failed"); return false; }
             foreach (Slot s in Slots) Marshal.WriteInt32(table, s.Number * 4, s.Order);

@@ -4,12 +4,44 @@
 
 Brings the PS3 costume DLC that were left out of **Tales of Graces f Remastered (Steam)** back into the game, **built from your own PS3 DLC dump**.
 
-- Costumes are **added as new titles**. No existing costume or title is replaced.
-- The original PS3 skeleton, skinning and **cloth/hair physics** are converted, not approximated.
-- The original battle themes come back for Haseo and the three idol costumes. In Options, keep Battle Music Settings on its first choice: when the battle playlist is active, the game gives it priority over costume music.
-- The victory scenes tied to these costumes are still in the remaster, but without subtitles: they get them back (French, and English for every other language). Home-made translation; the ones with Sophie and Pascal still have to be checked in game.
-- Only the DLC found in your dump are built. If you own two of them, you get two.
 - **No original game file is modified**: everything lives in `BepInEx/plugins/RestoredCostumes`.
+- Only the DLC found in your dump are built. If you own two of them, you get two.
+
+## What the patch adds
+
+**Costumes**
+- Up to 12 costumes (11 DLC, see the list below), **added as new titles**. No existing costume or title is replaced.
+- The original PS3 skeleton, skinning and **cloth/hair physics** are converted, not approximated.
+- They appear in the in-game DLC menu and count in the costume list like any other.
+
+**Music**
+- The original battle and victory themes play again with Haseo and the three idol costumes, at the same loudness as the game's own songs.
+- If you have the *Battle BGM Pack* DLC, five songs are also added to the **Battle Music Playlist** in Options: *Normal Battle* and *Howling Death* (.hack//Link), *Precog*, *Dazzling World* and *ALIVE* (Dearly Stars).
+- To hear a costume's own theme, keep Battle Music Settings on its first choice: when the playlist is active, the game gives it priority. The Code Geass, Miku, Toro and BoA costumes never had a theme of their own.
+
+**Victory scenes**
+- The special scenes tied to these costumes are still in the remaster (animation and Japanese voices) but had no subtitles. They get them back:
+
+| Scene | Costumes needed |
+|---|---|
+| Asbel | Suzaku |
+| Asbel and Malik | Haseo |
+| Cheria and Richard | Kallen |
+| Richard | Zero |
+| Sophie | C.C. |
+| Sophie (sings, shown as ♪) | Miku, Miku's Clothes |
+| Pascal | Toro |
+| Sophie, Cheria, Pascal and Richard: the Barona party | the three idols |
+| Sophie, Cheria, Pascal and Asbel: "We are?!" | the three idols |
+
+**Languages**
+- Titles, descriptions and subtitles exist in the **ten languages of the game**: Japanese, English, German, French, Spanish, Italian, Russian, Korean, Traditional and Simplified Chinese.
+- Japanese uses the PS3 texts and the lines heard in the voices (except for BoA). The others are home-made translations that reuse the names and terms of the official one. Corrections are welcome.
+
+**Fix**
+- Works around a crash of the game on exit.
+
+**Not checked in game yet**: the scenes with Sophie and Pascal, and languages other than French.
 
 > **This repository contains no game data.** No models, textures, music or DLC files are included, and requests for them will be closed. You need the Steam game and your own PS3 DLC.
 
@@ -55,7 +87,6 @@ Equip another title on every character and save first, then run the patcher with
 
 - The plugin only declares the slots it adds. **It does not unlock any paid Steam DLC.**
 - It checks the game version at start-up and disables itself if it does not recognise it, for example after an update.
-- It also works around a crash of the game on exit.
 - The gloss maps of the Miku costumes have no equivalent in the remaster and are ignored.
 - Problems: open an issue with `BepInEx/LogOutput.log`. Never attach game files.
 
@@ -74,12 +105,44 @@ Licensed under GPL-3.0. Unofficial fan project, not affiliated with Bandai Namco
 
 Remet dans **Tales of Graces f Remastered (Steam)** les costumes DLC PS3 qui en ont été retirés, **à partir de ta propre copie des DLC PS3**.
 
-- Les costumes sont **ajoutés comme nouveaux titres**. Rien n'est remplacé.
-- Le squelette, les poids et la **physique d'origine de la PS3** (capes, jupes, cheveux) sont convertis, pas approximés.
-- Les musiques de combat d'origine reviennent pour Haseo et les trois tenues d'idoles. Dans Options, laisse le réglage de la musique de combat sur son premier choix : si la liste de lecture est active, le jeu la fait passer avant la musique des tenues.
-- Les scènes de fin de combat propres à ces tenues, encore présentes dans le remaster mais muettes à l'écran, retrouvent des sous-titres (français, anglais pour les autres langues). Traduction maison ; celles de Sophie et Pascal restent à vérifier en jeu.
-- Seuls les DLC trouvés dans ta copie sont fabriqués : si tu en as deux, tu en auras deux.
 - **Aucun fichier d'origine du jeu n'est modifié.**
+- Seuls les DLC trouvés dans ta copie sont fabriqués : si tu en as deux, tu en auras deux.
+
+### Ce que le patch ajoute
+
+**Costumes**
+- Jusqu'à 12 costumes (11 DLC, voir le tableau plus haut), **ajoutés comme nouveaux titres**. Rien n'est remplacé.
+- Le squelette, les poids et la **physique d'origine de la PS3** (capes, jupes, cheveux) sont convertis, pas approximés.
+- Ils apparaissent dans le menu DLC du jeu et comptent dans la liste des costumes comme les autres.
+
+**Musiques**
+- Les musiques de combat et de victoire d'origine reviennent avec Haseo et les trois tenues d'idoles, au même volume que celles du jeu.
+- Si tu as le DLC de musiques de combat (*Battle BGM Pack*), cinq morceaux s'ajoutent aussi à la **liste de lecture** des Options : *Combat normal* et *Howling Death* (.hack//Link), *Precog*, *Dazzling World* et *ALIVE* (Dearly Stars).
+- Pour entendre la musique d'une tenue, laisse le réglage de la musique de combat sur son premier choix : si la liste de lecture est active, le jeu la fait passer avant. Les tenues Code Geass, Miku, Toro et BoA n'ont jamais eu de musique à elles.
+
+**Scènes de fin de combat**
+- Les scènes spéciales liées à ces tenues sont encore dans le remaster (animation et voix japonaises), mais sans sous-titres. Le patch les leur rend :
+
+| Scène | Tenues à porter |
+|---|---|
+| Asbel | Suzaku |
+| Asbel et Malik | Haseo |
+| Cheria et Richard | Kallen |
+| Richard | Zero |
+| Sophie | C.C. |
+| Sophie (elle chante, affiché ♪) | Miku, Habits de Miku |
+| Pascal | Toro |
+| Sophie, Cheria, Pascal et Richard : la fête de Barona | les trois idoles |
+| Sophie, Cheria, Pascal et Asbel : « Nous sommes ?! » | les trois idoles |
+
+**Langues**
+- Titres, descriptions et sous-titres existent dans les **dix langues du jeu** : japonais, anglais, allemand, français, espagnol, italien, russe, coréen, chinois traditionnel et simplifié.
+- Le japonais reprend les textes de la PS3 et ce que disent les voix (sauf pour BoA). Le reste est une traduction maison, avec les noms et termes officiels du jeu. Les corrections sont les bienvenues.
+
+**Correction**
+- Évite un plantage du jeu à la fermeture.
+
+**Pas encore vérifié en jeu** : les scènes de Sophie et Pascal, et les langues autres que le français.
 
 > **Ce dépôt ne contient aucune donnée du jeu** : ni modèle, ni texture, ni musique, ni DLC. Il te faut le jeu Steam et tes propres DLC PS3.
 
