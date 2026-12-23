@@ -1,4 +1,5 @@
 using System;
+using System.Threading;
 using System.Collections.Generic;
 using System.IO;
 using System.Runtime.InteropServices;
@@ -16,7 +17,7 @@ namespace RestoredCostumes
 {
     // Adds costumes in empty DLC slots. It never grants a paid Steam DLC:
     // only the slots added by this plugin are declared.
-    [BepInPlugin("local.tog.restoredcostumes", "Restored Costumes", "1.0.0")]
+    [BepInPlugin("local.tog.restoredcostumes", "Restored Costumes", "1.0.2")]
     public class Plugin : BaseUnityPlugin
     {
         class Slot { public int Number, Order; public string Folder; }
@@ -26,7 +27,7 @@ namespace RestoredCostumes
         static readonly List<Slot> Slots = new List<Slot>();
         static readonly List<List<Asset>> Packs = new List<List<Asset>>();
         static readonly List<KeyValuePair<string, string>> Redirects = new List<KeyValuePair<string, string>>();
-        class Track { public string File; public long Samples; }
+        static CriAtomExWaveVoicePool WavePool;
         static readonly Dictionary<string, Track> Music = new Dictionary<string, Track>();
         static readonly HashSet<CriAtomExPlayer> Used = new HashSet<CriAtomExPlayer>();
         static bool registered, busy;
@@ -75,7 +76,7 @@ namespace RestoredCostumes
                 if (p[0] == "slot") Slots.Add(new Slot { Number = int.Parse(p[1]), Order = int.Parse(p[2]), Folder = dir.Replace('\\', '/') });
                 else if (p[0] == "file") Redirects.Add(new KeyValuePair<string, string>(p[1], Path.Combine(dir, p[2]).Replace('\\', '/')));
                 else if (p[0] == "music")
-                    Music[p[1]] = new Track { File = Path.Combine(dir, p[2]).Replace('\\', '/'), Samples = long.Parse(p[3]) };
+                    Music[p[1]] = new Track { File = Path.Combine(dir, p[2]).Replace('\\', '/'), Samples = long.Parse(p[3]), Gain = p.Length > 4 ? double.Parse(p[4], System.Globalization.CultureInfo.InvariantCulture) : 0.45 };
                 else if (p[0] == "texture" || p[0] == "model")
                     assets.Add(new Asset { Model = p[0] == "model", Id = p[1], CloneOf = p[2], File = Path.Combine(dir, p[3]).Replace('\\', '/'), Guid = p[4] });
             }
@@ -91,13 +92,24 @@ namespace RestoredCostumes
                 if (Used.Remove(__instance)) __instance.UnsetCategory(); // player handed back to the game
                 return true;
             }
-            __instance.SetFile(null, t.File);
-            __instance.SetFormat(CriAtomEx.Format.ADX);
+            // Never hand ADX to this player: the game runs with a decryption key that CRI also applies to plain ADX,
+            // which comes out as extremely loud noise. PCM (WAVE) is played untouched.
+            try
+            {
+                if (WavePool == null) WavePool = new CriAtomExWaveVoicePool(4, 2, 48000, false, 0);
+                t.Load();
+            }
+            catch (Exception e) { L.LogError("Music unavailable: " + e.Message); return true; }
+            __instance.SetData(t.Data, t.Size);
+            __instance.SetFormat(CriAtomEx.Format.WAVE);
             __instance.SetNumChannels(2);
             __instance.SetSamplingRate(48000);
             __instance.SetCategory("BGM"); // follows the music volume setting
             Used.Add(__instance);
             L.LogInfo("Added music: " + __1);
+            string group = __1.Substring(0, __1.LastIndexOf('_') + 1); // get the other tracks of this costume ready
+            foreach (var m in Music)
+                if (m.Value != t && m.Key.StartsWith(group)) { Track o = m.Value; ThreadPool.QueueUserWorkItem(_ => { try { o.Load(); } catch { } }); }
             return false;
         }
 

@@ -1,5 +1,5 @@
 """PS3 battle themes (ATRAC3+ inside .SE3) -> looping CRI ADX."""
-import os, struct, subprocess, tempfile
+import os, re, struct, subprocess, tempfile
 import imageio_ffmpeg
 
 
@@ -14,6 +14,13 @@ def tracks(se3):
         size, off = struct.unpack('>2I', b[p + 0x14:p + 0x1C]); out.append(b[start + off:start + off + size])
     assert len(out) == n
     return list(zip(names, out)), bytes(head)
+
+
+def gain(path, victory):
+    """playback volume that gives a song the loudness of the game's own ones (-16 LUFS in battle, -15 for victory)"""
+    p = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), '-hide_banner', '-nostats', '-i', path, '-af', 'ebur128', '-f', 'null', '-'], stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    m = re.findall(rb'I:\s+(-?[\d.]+) LUFS', p.stderr)
+    return max(.05, min(.7, 10 ** (((-15 if victory else -16) - float(m[-1])) / 20))) if m else .45
 
 
 def to_adx(at3, path):

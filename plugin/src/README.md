@@ -1,6 +1,6 @@
 # Building the plugin
 
-`../RestoredCostumes.dll` is built from `Plugin.cs` as a .NET Framework library (C# latest). References, all taken from your own
+`../RestoredCostumes.dll` is built from `Plugin.cs` and `Track.cs` as a .NET Framework library (C# latest). References, all taken from your own
 installation: `BepInEx.dll` and `0Harmony.dll` (BepInEx/core), and from `Tales of Graces f Remastered_Data/Managed`:
 `Assembly-CSharp.dll`, `CriMw.CriWare.Runtime.dll`, `Unity.Addressables.dll`, `Unity.ResourceManager.dll`, the `UnityEngine*.dll`
 modules, `mscorlib.dll`, `netstandard.dll`, `System*.dll`.

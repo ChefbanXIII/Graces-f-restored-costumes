@@ -251,7 +251,7 @@ def costume(T, c, dump, hd, root, log):
             if first is None and d[:4] == b'SE3 ':       # battle music
                 tr, bank = audio.tracks(d); nm = tr[0][0]; nm = 'ADDSD' + nm[5:].rsplit('_', 1)[0]; bank_file = nm.lower() + '.se3'
                 for cue, at3 in tr:
-                    lines.append('music|%s|%s.adx|%d' % (cue, cue, audio.to_adx(at3, os.path.join(tmp, cue + '.adx')))); log('    music %s' % cue)
+                    adx = os.path.join(tmp, cue + '.adx'); n = audio.to_adx(at3, adx); lines.append('music|%s|%s.adx|%d|%.2f' % (cue, cue, n, audio.gain(adx, '_R' in cue[-3:]))); log('    music %s' % cue)
                 with open(os.path.join(tmp, bank_file), 'wb') as f:
                     f.write(bank)
                 lines.append('file|%s|%s' % (bank_file, bank_file)); pad = al32(len(bank)); F.append((nm.encode() + b'.SE3', pad, len(bank))); body += bank.ljust(pad, b'\0')
