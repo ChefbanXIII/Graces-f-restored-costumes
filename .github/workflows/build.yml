@@ -35,4 +35,8 @@ jobs:
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" dist/RestoredCostumesPatcher.exe --title "$GITHUB_REF_NAME" --notes-file RELEASE_NOTES.md --prerelease
+        run: |
+          # the release may already exist when it was created from the GitHub page
+          gh release view "$GITHUB_REF_NAME" || gh release create "$GITHUB_REF_NAME" --title "$GITHUB_REF_NAME" --notes-file RELEASE_NOTES.md --prerelease
+          gh release edit "$GITHUB_REF_NAME" --notes-file RELEASE_NOTES.md --prerelease
+          gh release upload "$GITHUB_REF_NAME" dist/RestoredCostumesPatcher.exe --clobber
