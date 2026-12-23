@@ -6,7 +6,7 @@ First public version. Download **RestoredCostumesPatcher.exe** below, then follo
 - Subtitles for the costume victory scenes
 - Texts in the ten languages of the game
 
-**Pre-release**: the scenes with Sophie and Pascal and the languages other than French have not been checked in game yet. Back up your saves first.
+**Pre-release**: the costumes, music and plugin were tested in game, but not yet an installation made entirely by this exe. The scenes with Sophie and Pascal and the languages other than French have not been checked in game yet. Back up your saves first.
 
 ---
 
@@ -18,4 +18,4 @@ Première version publique. Télécharge **RestoredCostumesPatcher.exe** ci-dess
 - Les sous-titres des scènes de fin de combat liées aux costumes
 - Les textes dans les dix langues du jeu
 
-**Préversion** : les scènes de Sophie et Pascal et les langues autres que le français n'ont pas encore été vérifiées en jeu. Sauvegarde tes parties avant.
+**Préversion** : les costumes, les musiques et le module ont été testés en jeu, mais pas encore une installation faite entièrement par cet exe. Les scènes de Sophie et Pascal et les langues autres que le français n'ont pas encore été vérifiées en jeu. Sauvegarde tes parties avant.
