@@ -74,7 +74,10 @@ DLC are recognised by their content, so the file number does not matter. The oth
 1. Back up your saves (`%LOCALAPPDATA%\BANDAI NAMCO Entertainment\Tales of Graces f Remastered\Saved`) and close the game.
 2. Dump and **decrypt** your PS3 DLC. You need the `contentsNNNB` and `contentsNNND` files (`.edat` or `.dat`), in a folder or a zip. This tool does not decrypt anything.
 3. Download `RestoredCostumesPatcher.exe` from the [Releases](../../releases) page and run it. It finds the Steam game, asks for your DLC folder and shows what it found.
-4. Start the game, load your save, open the **DLC section** and add the new titles: they are not added automatically.
+4. Start the game, load your save, open the **Items** menu and go to the last tab (antenna icon): this is the **DLC section**. Choose each new costume and press **Use** to add its title: they are not added automatically.
+
+   ![The DLC section of the Items menu](images/dlc.jpg)
+
 5. Equip the title and level it up to unlock its costume, then wear it.
 
 The mod loader ([BepInEx](https://github.com/BepInEx/BepInEx) 5.4.23.2) is downloaded from its official release if it is not installed yet, and its checksum is verified.
@@ -182,7 +185,10 @@ Les DLC sont reconnus à leur contenu : le numéro du fichier n'a pas d'importan
 1. Sauvegarde tes parties (`%LOCALAPPDATA%\BANDAI NAMCO Entertainment\Tales of Graces f Remastered\Saved`) et ferme le jeu.
 2. Extrais et **déchiffre** tes DLC PS3. Il faut les fichiers `contentsNNNB` et `contentsNNND` (`.edat` ou `.dat`), dans un dossier ou un zip. L'outil ne déchiffre rien.
 3. Télécharge `RestoredCostumesPatcher.exe` sur la page [Releases](../../releases) et lance-le. Il trouve le jeu Steam, demande ton dossier de DLC et affiche ce qu'il a reconnu.
-4. Lance le jeu, charge ta partie, ouvre la **section DLC** et ajoute les nouveaux titres : ils ne s'ajoutent pas tout seuls.
+4. Lance le jeu, charge ta partie, ouvre le menu **Objets** et va sur le dernier onglet (l'icône d'antenne) : c'est la **section DLC**. Choisis chaque nouvelle tenue et appuie sur **Utiliser** pour ajouter son titre : ils ne s'ajoutent pas tout seuls.
+
+   ![La section DLC du menu Objets](images/dlc.jpg)
+
 5. Équipe le titre et monte-le en niveau pour débloquer son costume, puis mets-le.
 
 Le chargeur de mods ([BepInEx](https://github.com/BepInEx/BepInEx) 5.4.23.2) est téléchargé depuis sa page officielle s'il n'est pas encore installé, et le fichier est vérifié.
