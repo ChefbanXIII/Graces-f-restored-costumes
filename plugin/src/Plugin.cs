@@ -17,7 +17,7 @@ namespace RestoredCostumes
 {
     // Adds costumes in empty DLC slots. It never grants a paid Steam DLC:
     // only the slots added by this plugin are declared.
-    [BepInPlugin("local.tog.restoredcostumes", "Restored Costumes", "1.0.2")]
+    [BepInPlugin("local.tog.restoredcostumes", "Restored Costumes", "1.1.0")]
     public class Plugin : BaseUnityPlugin
     {
         class Slot { public int Number, Order; public string Folder; }
@@ -62,6 +62,12 @@ namespace RestoredCostumes
                     h.Patch(AccessTools.Method(typeof(CriAtomExAcb), "GetWaveFormInfo", new[] { typeof(string), typeof(CriAtomEx.WaveformInfo).MakeByRefType() }), prefix: new HarmonyMethod(typeof(Plugin), nameof(BeforeWave)));
                 }
                 catch (Exception e) { Music.Clear(); L.LogError("Music disabled: " + e); }
+                try
+                {
+                    h.Patch(AccessTools.Method(typeof(Noble.SoundManager), "PlaySound"), postfix: new HarmonyMethod(typeof(Plugin), nameof(AfterPlaySound)));
+                    h.Patch(AccessTools.Method(typeof(Noble.SoundManager), "GetMessageId"), postfix: new HarmonyMethod(typeof(Plugin), nameof(AfterMessageId)));
+                }
+                catch (Exception e) { Subtitles.Native = 0; L.LogError("Subtitles disabled: " + e.Message); }
                 L.LogInfo("Ready: " + Slots.Count + " slot(s), " + Packs.Count + " pack(s).");
             }
             catch (Exception e) { L.LogError(e); }
@@ -121,6 +127,20 @@ namespace RestoredCostumes
             __result = true; return false;
         }
 
+        // Subtitles of the costume victory scenes
+        static void AfterPlaySound(string __2, uint __result)
+        {
+            if (__2 == null || !__2.StartsWith("VB")) return;
+            try { Subtitles.Voice(__2, __result, Time.unscaledTime); } catch (Exception e) { L.LogError(e); }
+        }
+
+        static void AfterMessageId(uint __0, ref long __result)
+        {
+            try { __result = Subtitles.Message(__0, __result, Time.unscaledTime, SingletonLanguage()); } catch (Exception e) { Subtitles.Native = 0; L.LogError(e); }
+        }
+
+        static string SingletonLanguage() { return Noble.UnityLanguageFunctions.GetTextLanguageString(); }
+
         static bool PatchTable()
         {
             IntPtr m = LoadLibraryW(Path.Combine(Application.dataPath, "Plugins/x86_64/GameNative.dll").Replace('/', '\\'));
@@ -131,6 +151,7 @@ namespace RestoredCostumes
             foreach (Slot s in Slots)
                 if (s.Number < 1 || s.Number >= TableLen || Marshal.ReadInt32(table, s.Number * 4) != -1) { L.LogError("Slot " + s.Number + " is not free: plugin disabled."); return false; }
             if (!HookPath(m)) return false;
+            Subtitles.Native = m.ToInt64();
             uint old, dummy;
             if (!VirtualProtect(table, (UIntPtr)(TableLen * 4), 4, out old)) { L.LogError("VirtualProtect failed"); return false; }
             foreach (Slot s in Slots) Marshal.WriteInt32(table, s.Number * 4, s.Order);
