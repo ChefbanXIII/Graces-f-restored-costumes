@@ -10,9 +10,9 @@ Brings the PS3 costume DLC that were left out of **Tales of Graces f Remastered 
 ## What the patch adds
 
 **Costumes**
-- Up to 12 costumes (11 DLC, see [the table](#supported-dlc)), **added as new titles**. No existing costume or title is replaced.
+- Up to 12 **new titles, each with its costume** (11 DLC, see [the table](#supported-dlc)). No existing title or costume is replaced.
 - The costumes move as they did on PS3: the skeleton, the way the outfit follows the body and the **original physics** (capes, skirts, hair) come straight from the DLC, nothing is redone by hand. Only the BoA costume lacks its original physics.
-- They appear in the in-game DLC menu and count in the costume list like any other.
+- **Once in game, you have to add the titles yourself** from the DLC section, like any other DLC. They then count in the title and costume lists.
 
 **Music**
 - The original battle and victory themes play again with Haseo and the three idol costumes, at the same loudness as the game's own songs.
@@ -68,7 +68,8 @@ DLC are recognised by their content, so the file number does not matter. The oth
 1. Back up your saves (`%LOCALAPPDATA%\BANDAI NAMCO Entertainment\Tales of Graces f Remastered\Saved`) and close the game.
 2. Dump and **decrypt** your PS3 DLC. You need the `contentsNNNB` and `contentsNNND` files (`.edat` or `.dat`), in a folder or a zip. This tool does not decrypt anything.
 3. Download `RestoredCostumesPatcher.exe` from the [Releases](../../releases) page and run it. It finds the Steam game, asks for your DLC folder and shows what it found.
-4. Start the game and claim the new DLC from the in-game DLC menu, like any other. Equip the title and level it up to unlock the costume.
+4. Start the game, load your save, open the **DLC section** and add the new titles: they are not added automatically.
+5. Equip the title and level it up to unlock its costume, then wear it.
 
 The mod loader ([BepInEx](https://github.com/BepInEx/BepInEx) 5.4.23.2) is downloaded from its official release if it is not installed yet, and its checksum is verified.
 
@@ -111,9 +112,9 @@ Remet dans **Tales of Graces f Remastered (Steam)** les costumes DLC PS3 qui en 
 ### Ce que le patch ajoute
 
 **Costumes**
-- Jusqu'à 12 costumes (11 DLC, voir [le tableau](#dlc-pris-en-charge)), **ajoutés comme nouveaux titres**. Aucun costume ni titre existant n'est remplacé.
+- Jusqu'à 12 **nouveaux titres, chacun avec son costume** (11 DLC, voir [le tableau](#dlc-pris-en-charge)). Aucun titre ni costume existant n'est remplacé.
 - Les tenues bougent comme sur PS3 : le squelette, la façon dont la tenue suit le corps et la **physique d'origine** (capes, jupes, cheveux) viennent directement des DLC, rien n'est refait à la main. Seule la tenue BoA n'a pas sa physique d'origine.
-- Ils apparaissent dans le menu DLC du jeu et comptent dans la liste des costumes comme les autres.
+- **Une fois en jeu, il faut ajouter les titres toi-même** dans la section DLC, comme pour les autres DLC. Ils comptent ensuite dans les listes de titres et de costumes.
 
 **Musiques**
 - Les musiques de combat et de victoire d'origine reviennent avec Haseo et les trois tenues d'idoles, au même volume que celles du jeu.
@@ -169,7 +170,8 @@ Les DLC sont reconnus à leur contenu : le numéro du fichier n'a pas d'importan
 1. Sauvegarde tes parties (`%LOCALAPPDATA%\BANDAI NAMCO Entertainment\Tales of Graces f Remastered\Saved`) et ferme le jeu.
 2. Extrais et **déchiffre** tes DLC PS3. Il faut les fichiers `contentsNNNB` et `contentsNNND` (`.edat` ou `.dat`), dans un dossier ou un zip. L'outil ne déchiffre rien.
 3. Télécharge `RestoredCostumesPatcher.exe` sur la page [Releases](../../releases) et lance-le. Il trouve le jeu Steam, demande ton dossier de DLC et affiche ce qu'il a reconnu.
-4. Lance le jeu et récupère les nouveaux DLC dans le menu DLC, comme les autres. Équipe le titre et monte-le en niveau pour débloquer le costume.
+4. Lance le jeu, charge ta partie, ouvre la **section DLC** et ajoute les nouveaux titres : ils ne s'ajoutent pas tout seuls.
+5. Équipe le titre et monte-le en niveau pour débloquer son costume, puis mets-le.
 
 Le chargeur de mods ([BepInEx](https://github.com/BepInEx/BepInEx) 5.4.23.2) est téléchargé depuis sa page officielle s'il n'est pas encore installé, et le fichier est vérifié.
 
