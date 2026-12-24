@@ -22,7 +22,7 @@ Brings the PS3 costume DLC that were left out of **Tales of Graces f Remastered 
 
 **Music**
 - Haseo and the three idol costumes come **with their own battle and victory themes**, taken from the same PS3 DLC as the costume: nothing else is needed. They play as soon as the costume is worn, at the same loudness as the game's own songs.
-- Bonus: these battle songs can also be picked in the **Battle Music Playlist** in Options, without wearing the costume. That menu only exists if you own the *Battle BGM Pack*, a separate Steam DLC. Five songs are added to it: *Normal Battle* and *Howling Death* (.hack//Link), *Precog*, *Dazzling World* and *ALIVE* (Dearly Stars).
+- Bonus: these battle songs can also be picked in the **Battle Music Playlist** in Options, without wearing the costume. That menu only exists if you own the *Battle BGM Pack*, which comes with the Deluxe Edition or the [Deluxe Upgrade Pack](https://store.steampowered.com/app/3036400/) on Steam. Five songs are added to it: *Normal Battle* and *Howling Death* (.hack//Link), *Precog*, *Dazzling World* and *ALIVE* (Dearly Stars).
 - To hear a costume's own theme, keep Battle Music Settings on its first choice: when the playlist is active, the game gives it priority. The Code Geass, Miku, Toro and BoA costumes never had a theme of their own.
 
 **Victory scenes**
@@ -133,7 +133,7 @@ Remet dans **Tales of Graces f Remastered (Steam)** les costumes DLC PS3 qui en 
 
 **Musiques**
 - Haseo et les trois tenues d'idoles viennent **avec leurs musiques de combat et de victoire**, tirées du même DLC PS3 que le costume : il ne faut rien d'autre. Elles se lancent dès que la tenue est portée, au même volume que celles du jeu.
-- En bonus, ces musiques de combat peuvent aussi être choisies dans la **liste de lecture** des Options, sans porter la tenue. Ce menu n'existe que si tu as le *Battle BGM Pack*, un autre DLC, vendu sur Steam. Cinq morceaux y sont ajoutés : *Combat normal* et *Howling Death* (.hack//Link), *Precog*, *Dazzling World* et *ALIVE* (Dearly Stars).
+- En bonus, ces musiques de combat peuvent aussi être choisies dans la **liste de lecture** des Options, sans porter la tenue. Ce menu n'existe que si tu as le *Battle BGM Pack*, inclus dans l'édition Deluxe ou dans le [Deluxe Upgrade Pack](https://store.steampowered.com/app/3036400/) sur Steam. Cinq morceaux y sont ajoutés : *Combat normal* et *Howling Death* (.hack//Link), *Precog*, *Dazzling World* et *ALIVE* (Dearly Stars).
 - Pour entendre la musique d'une tenue, laisse le réglage de la musique de combat sur son premier choix : si la liste de lecture est active, le jeu la fait passer avant. Les tenues Code Geass, Miku, Toro et BoA n'ont jamais eu de musique à elles.
 
 **Scènes de fin de combat**
