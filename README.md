@@ -42,7 +42,7 @@ Brings the PS3 costume DLC that were left out of **Tales of Graces f Remastered 
 
 **Languages**
 - Titles, descriptions and subtitles exist in the **ten languages of the game**: Japanese, English, German, French, Spanish, Italian, Russian, Korean, Traditional and Simplified Chinese.
-- Japanese uses the PS3 texts and the lines heard in the voices (except for BoA). The others are home-made translations that reuse the names and terms of the official one. Corrections are welcome.
+- Japanese uses the PS3 texts and the lines heard in the voices (except for BoA). The others were **translated with the help of Claude (AI)**, reusing the names and terms of the official translation. Corrections are welcome.
 
 **Fix**
 - Works around a crash of the game on exit.
@@ -105,7 +105,7 @@ Equip another title on every character and save first, then run the patcher with
 - **eArmada8** – [gracesf_model_tool](https://github.com/eArmada8/gracesf_model_tool), the reference for the PS3 model format
 - **V** – [voeu.neocities.org](https://voeu.neocities.org/mods/graces) – the original costume ports, optional source for HD textures and the BoA costume
 - [BepInEx](https://github.com/BepInEx/BepInEx), [Harmony](https://github.com/pardeike/Harmony), [UnityPy](https://github.com/K0lb3/UnityPy), [FFmpeg](https://ffmpeg.org)
-- Written with the help of Claude (Anthropic)
+- Code and translations made with the help of Claude (Anthropic)
 
 Licensed under GPL-3.0. Unofficial fan project, not affiliated with Bandai Namco Entertainment or the owners of the licences featured in the DLC.
 
@@ -153,7 +153,7 @@ Remet dans **Tales of Graces f Remastered (Steam)** les costumes DLC PS3 qui en 
 
 **Langues**
 - Titres, descriptions et sous-titres existent dans les **dix langues du jeu** : japonais, anglais, allemand, français, espagnol, italien, russe, coréen, chinois traditionnel et simplifié.
-- Le japonais reprend les textes de la PS3 et ce que disent les voix (sauf pour BoA). Le reste est une traduction maison, avec les noms et termes officiels du jeu. Les corrections sont les bienvenues.
+- Le japonais reprend les textes de la PS3 et ce que disent les voix (sauf pour BoA). Le reste a été **traduit avec l'aide de Claude (IA)**, avec les noms et termes officiels du jeu. Les corrections sont les bienvenues.
 
 **Correction**
 - Évite un plantage du jeu à la fermeture.
@@ -216,6 +216,6 @@ Le chargeur de mods ([BepInEx](https://github.com/BepInEx/BepInEx) 5.4.23.2) est
 - **eArmada8** – [gracesf_model_tool](https://github.com/eArmada8/gracesf_model_tool), la référence pour le format des modèles PS3
 - **V** – [voeu.neocities.org](https://voeu.neocities.org/mods/graces) – les portages de costumes d'origine, source facultative des textures HD et de la tenue BoA
 - [BepInEx](https://github.com/BepInEx/BepInEx), [Harmony](https://github.com/pardeike/Harmony), [UnityPy](https://github.com/K0lb3/UnityPy), [FFmpeg](https://ffmpeg.org)
-- Écrit avec l'aide de Claude (Anthropic)
+- Code et traductions faits avec l'aide de Claude (Anthropic)
 
 Sous licence GPL-3.0. Projet de fan non officiel, sans lien avec Bandai Namco Entertainment ni avec les détenteurs des licences présentes dans les DLC.
