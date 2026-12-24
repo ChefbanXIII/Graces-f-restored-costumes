@@ -47,7 +47,7 @@ Brings the PS3 costume DLC that were left out of **Tales of Graces f Remastered 
 **Fix**
 - Works around a crash of the game on exit.
 
-**Not checked in game yet**: the scenes with Sophie and Pascal, and languages other than French.
+**Not checked in game yet**: the subtitles of the victory scenes that include Sophie or Pascal (Sophie as C.C. or Miku, Pascal as Toro, and the two group scenes with the three idols), and languages other than French.
 
 > **This repository contains no game data.** No models, textures, music or DLC files are included, and requests for them will be closed. You need the Steam game and your own PS3 DLC.
 
@@ -158,7 +158,7 @@ Remet dans **Tales of Graces f Remastered (Steam)** les costumes DLC PS3 qui en 
 **Correction**
 - Évite un plantage du jeu à la fermeture.
 
-**Pas encore vérifié en jeu** : les scènes de Sophie et Pascal, et les langues autres que le français.
+**Pas encore vérifié en jeu** : les sous-titres des scènes de fin de combat où Sophie ou Pascal apparaît (Sophie en C.C. ou en Miku, Pascal en Toro, et les deux scènes de groupe avec les trois idoles), et les langues autres que le français.
 
 > **Ce dépôt ne contient aucune donnée du jeu** : ni modèle, ni texture, ni musique, ni DLC. Les demandes de ce genre seront fermées. Il te faut le jeu Steam et tes propres DLC PS3.
 
