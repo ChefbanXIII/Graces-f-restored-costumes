@@ -82,7 +82,7 @@ DLC are recognised by their content, so the file number does not matter. The oth
 
 The mod loader ([BepInEx](https://github.com/BepInEx/BepInEx) 5.4.23.2) is downloaded from its official release if it is not installed yet, and its checksum is verified.
 
-**Sharper textures (optional).** Costume textures are the PS3 originals by default. If you have the *Wii_PS3 DLC Ports* mod by **V** ([voeu.neocities.org](https://voeu.neocities.org)), give its zip to the patcher to use its upscaled textures and to add the BoA costume.
+**Sharper textures (optional).** Costume textures are the PS3 originals by default. If you have the *Wii_PS3 DLC Ports* mod by **V** ([voeu.neocities.org](https://voeu.neocities.org/mods/graces)), give its zip to the patcher to use its upscaled textures and to add the BoA costume.
 
 ### Command line
 
@@ -103,7 +103,7 @@ Equip another title on every character and save first, then run the patcher with
 ## Credits
 
 - **eArmada8** – [gracesf_model_tool](https://github.com/eArmada8/gracesf_model_tool), the reference for the PS3 model format
-- **V** – [voeu.neocities.org](https://voeu.neocities.org) – the original costume ports, optional source for HD textures and the BoA costume
+- **V** – [voeu.neocities.org](https://voeu.neocities.org/mods/graces) – the original costume ports, optional source for HD textures and the BoA costume
 - [BepInEx](https://github.com/BepInEx/BepInEx), [Harmony](https://github.com/pardeike/Harmony), [UnityPy](https://github.com/K0lb3/UnityPy), [FFmpeg](https://ffmpeg.org)
 - Written with the help of Claude (Anthropic)
 
@@ -193,7 +193,7 @@ Les DLC sont reconnus à leur contenu : le numéro du fichier n'a pas d'importan
 
 Le chargeur de mods ([BepInEx](https://github.com/BepInEx/BepInEx) 5.4.23.2) est téléchargé depuis sa page officielle s'il n'est pas encore installé, et le fichier est vérifié.
 
-**Textures plus nettes (facultatif).** Par défaut, les textures des costumes sont celles de la PS3. Si tu as le mod *Wii_PS3 DLC Ports* de **V** ([voeu.neocities.org](https://voeu.neocities.org)), donne son zip au patcheur pour utiliser ses textures améliorées et ajouter la tenue BoA.
+**Textures plus nettes (facultatif).** Par défaut, les textures des costumes sont celles de la PS3. Si tu as le mod *Wii_PS3 DLC Ports* de **V** ([voeu.neocities.org](https://voeu.neocities.org/mods/graces)), donne son zip au patcheur pour utiliser ses textures améliorées et ajouter la tenue BoA.
 
 #### Ligne de commande
 
@@ -214,7 +214,7 @@ Le chargeur de mods ([BepInEx](https://github.com/BepInEx/BepInEx) 5.4.23.2) est
 ### Crédits
 
 - **eArmada8** – [gracesf_model_tool](https://github.com/eArmada8/gracesf_model_tool), la référence pour le format des modèles PS3
-- **V** – [voeu.neocities.org](https://voeu.neocities.org) – les portages de costumes d'origine, source facultative des textures HD et de la tenue BoA
+- **V** – [voeu.neocities.org](https://voeu.neocities.org/mods/graces) – les portages de costumes d'origine, source facultative des textures HD et de la tenue BoA
 - [BepInEx](https://github.com/BepInEx/BepInEx), [Harmony](https://github.com/pardeike/Harmony), [UnityPy](https://github.com/K0lb3/UnityPy), [FFmpeg](https://ffmpeg.org)
 - Écrit avec l'aide de Claude (Anthropic)
 
